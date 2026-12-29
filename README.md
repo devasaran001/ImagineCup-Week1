@@ -2,7 +2,7 @@
 
 Student: DEVANISANTH A
 
-AI-assisted practice materials prepared for review. Personal assessment scores, local setup verification and learning reflections are pending.
+Personal assessment scores, local setup verification and learning reflections are pending.
 
 - Day 1: Baseline Assessment
 - Day 2: Environment Setup
