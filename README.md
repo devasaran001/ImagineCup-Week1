@@ -2,18 +2,40 @@
 
 **Student:** DEVANISANTH A
 
-## Work completed
+## Overview
 
-- **Day 1:** Practised baseline questions on Python and programming logic.
-- **Day 2:** Set up the Python development environment and checked available development tools.
-- **Day 3:** Practised variables, type conversion, operators, string formatting and list calculations.
-- **Day 4:** Worked through five conditional and loop exercises and reviewed a Student Performance Analysis System for marks validation, grading, ranking and class statistics.
-- **Day 5:** Organized the Week 1 project into daily folders and documented the activities on GitHub.
+Week 1 focuses on programming fundamentals and a [student performance analysis program](Day4-Conditionals-and-Loops/student_performance.py) that validates marks, calculates grades and ranks students.
 
-## Learning outcomes
+## Daily Progress
 
-- Revised variables, data types, Boolean expressions and basic problem-solving.
-- Learned how to verify Python, pip, Git and development tool availability.
-- Learned how to work with different data types and calculate mean and maximum values.
-- Learned how to combine functions, lists, conditions, loops and sorting to analyze student marks.
-- Learned repository organization, README documentation and Python file exclusions.
+### [Day 1 – Baseline Assessment](Day1-Baseline-Assessment/)
+
+- Practised baseline questions on Python and programming logic.
+- **Learning goal** — Identify foundational programming concepts and apply basic reasoning.
+
+### [Day 2 – Development Environment Setup](Day2-Environment-Setup/)
+
+- Set up the Python development environment and checked available development tools.
+- **Learning goal** — Read the verification output and identify tools that the terminal cannot locate.
+
+### [Day 3 – Python Fundamentals](Day3-Python-Fundamentals/)
+
+- Practised variables, type conversion, operators, string formatting and list calculations.
+- **Learning goal** — Calculate a mean and maximum, format the output and check that the list length matches the expected count.
+
+### [Day 4 – Conditionals and Loops](Day4-Conditionals-and-Loops/)
+
+- Worked through five conditional and loop exercises and reviewed a Student Performance Analysis System for marks validation, grading, ranking and class statistics.
+- **Learning goal** — Explain how a condition selects values and how a loop builds a result one step at a time. Explain how validated marks become grades and class statistics.
+
+### [Day 5 – GitHub Setup](Day5-GitHub-Setup/)
+
+- Organized the Week 1 project into daily folders and documented the activities on GitHub.
+- **Learning goal** — Organize a repository, explain which files Git ignores and write a clear progress entry.
+
+## Technologies Used
+
+- Python and pip
+- Jupyter Notebook
+- Visual Studio Code
+- Git and GitHub
